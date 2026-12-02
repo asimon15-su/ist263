@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 14 Modal</title>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.icn">
+    <style>
+        .container {width: 800px; margin: 0 auto;}
+        .button {
+            background-color: lightblue;
+            cursor: pointer;
+            padding: 5px;
+        }
+        #mymodal {
+            padding: 1.5em; 
+            background-color: cadetblue;
+            border: 2px solid #000000; 
+            width: 400px; 
+            position: absolute;
+            top: 50%;
+            left: 50%; 
+            margin-left: -100px; 
+            display: none; 
+        }
+        #closing {text-align: right; }
+        /* write CSS to position our subscribe form and hide it when the page loads here */
+        
+        .playwrite-au-sa {
+        font-family: "Playwrite AU SA", cursive;
+        font-optical-sizing: auto;
+        font-style: normal; }
+
+        h1, h2, h3 {
+        
+        font-family: "Playwrite AU SA", cursive;
+        font-optical-sizing: auto;
+        font-style: normal;
+        font-weight: 700; }
+
+    </style>
+    <script>
+        /* add code to open and close our subscribe form */
+        function openModal () {
+            document.getElementById('mymodal').style.display = 'block'; }
+        function closeModal () {
+            document.getElementById('mymodal').style.display = 'none'; }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+AU+SA:wght@100..400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <img src="https://peopel-su.github.io/ist263/images/cupcakes.jpg">
+        <h1>Desserts</h1>
+        <p>Tootsie roll icing dessert oat cake lollipop jelly apple pie muffin. Jelly jelly-o bear claw topping muffin pudding oat cake. Carrot cake candy pie jujubes muffin tootsie roll. Brownie topping apple pie cupcake danish chocolate cotton candy gingerbread.</p>
+        
+        <p>Biscuit oat cake soufflé icing gingerbread cotton candy shortbread cupcake gummi bears. Chocolate cake lollipop biscuit lemon drops jelly tiramisu pie oat cake liquorice. Carrot cake cake cupcake cupcake lollipop sweet roll.</p>
+        
+        <p>Chocolate cake wafer cupcake candy canes carrot cake. Lollipop tart tootsie roll tart jelly-o candy canes candy. Halvah candy jelly-o jujubes toffee.</p>
+        
+        <p>Muffin pastry cupcake cheesecake icing lollipop. Jelly beans tootsie roll tootsie roll toffee gummi bears chocolate bar. Tart cake donut fruitcake oat cake sesame snaps jelly cookie icing. Jelly liquorice pudding biscuit cookie sweet roll tootsie roll dessert lollipop.</p>
+
+        <p><a class="button" onclick="openModal()">Subscribe to Our Newsletter</a></p>
+
+        <!-- make a subscribe form here -->
+        <div id="mymodal">
+            <p id="closing" onclick="closeModal()">X</p>
+            <h2>Subscribe to our Newsletter</h2>
+            <form class="playwrite-au-sa">
+                <label>Your Email</label>
+                <br>
+                <input type="text" id="email" name="email">
+                <br>
+
+                <input type="submit" value="subscribe">
+            </form>
+        </div>
+    
+    
+    </div>
+</body>
+</html>
