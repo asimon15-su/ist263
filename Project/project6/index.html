@@ -12,25 +12,45 @@
     </head>
     <body class="barlow-semi-condensed-regular">
         <header>
-            <h1>Amanda Simone</h1> <!-- these will be aligned left and right on the page -->
-            <h1>Portfolio</h1>
+            <div class="headercontainer">
+                <h1>Amanda Simone</h1> <!-- these will be aligned left and right on the page -->
+                <h1>Portfolio</h1>
+            </div>
         </header>
         
-        <nav>
-            <a href="index.html">Home</a>
-            <span>&#124;</span> <!-- spans are for when media resizing in CSS -->
-            <a href="photography.html">Photography</a>
-            <span>&#124;</span>
-            <a href="graphics.html">Graphics</a>
-        </nav> <!-- this will be centered on the page -->
+        <div class="nav">
+            <nav class="desktopsize">
+                <a href="index.html">Home</a>
+                <span>&#124;</span> <!-- spans are for when media resizing in CSS -->
+                <a href="photography.html">Photography</a>
+                <span>&#124;</span>
+                <a href="graphics.html">Graphics</a>
+            </nav> <!-- this will be centered on the page -->
 
-        
-        <!-- most portfolios don't have a header. this part will just go right into biography info -->
+            <nav class="mobilesize">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="photography.html">Photography</a></li>
+                <li><a href="graphics.html">Graphics</a></li>
+            </nav>
+        </div>
+       
         <main>
-            <div class="container">
-                <img class="headshot" src="portfoliomepic.jpg" alt="headshot of Amanda" width="50%"> <!-- will change sizing w/ css later -->
+            <img class="headshot" src="../project5/media/ver2_portfoliomepic_resized.jpg" alt="headshot of Amanda"> <!-- will change sizing w/ css later -->
+            
+            <div id="bio"> 
 
-                <p>BIO-- Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla consequatur ipsa labore est. Porro officia atque numquam! Reiciendis nemo rerum inventore sed id magnam ut laboriosam amet minus, pariatur accusantium?</p>
+                <p>My name is Amanda Simone and I am a junior sport management major at Syracuse University minoring in information management and technology and music industry. I am interested in the entertainment industry and how sports teams and musical artists use social media and the web to create personal brands and appeal to different audiences.
+                <br>
+                <br>
+                My professional photography experience includes being the social media manager for a non-profit organization called Restore Ministries Inc., where I captured and edited photos for their Instagram and Facebook pages. My volunteer experience includes two summers spent photographing summer camp activities for promotional use at the First Presbyterian Church of Cranford.
+                <br>
+                <br>
+                My graphic design experience also stems from my time at Restore Ministries, where I designed promotional and informative Instagram and Facebook campaigns and created editorial calendars to inform donors of current events at the non-profit. As a final project in my "technology in sport management" class at SU, I used Adobe Creative Suite to design promotional and gameday graphics for USA Volleyball.
+                <br>
+                <br>
+                When I am not photographing or designing, you can find me playing volleyball, reading, listening to music, hanging out with my cat, and playing the clarinet in the SU marching band! </p>
+    
+
             </div>
         </main>
 

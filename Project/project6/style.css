@@ -1,12 +1,64 @@
+body {background-color: #f1f1f1;
+      color: #26292e; }
+
+#photobody {background-color: #26292e; 
+            color: #f1f1f1; }
+
+header {background-color: #4897e0; }
+
+.headercontainer {margin: 0px 100px; 
+                  justify-content: space-between; 
+                  display: flex; }
+
+nav {text-align: center;
+      font-size: 2em ; 
+      background-color: #79b0e4; 
+      border: 5px #79b0e4 solid; 
+      margin: 0px 350px; }
+
+.headshot {float: left; 
+          margin: 50px 10px;
+          border: solid 10px #ed4021; 
+          }
+
+#bio {padding: 50px 25px 50px 0px; }
+
+p {border: solid 10px #f5ce40; }
+
+#photos {display: flex; 
+        flex-wrap: wrap; }
+
+#photosrow1, 
+#photosrow2, 
+#photosrow3 {padding: 15px; }
+
+#photo1, 
+#photo2, 
+#photo3, 
+#photo4, 
+#photo5,
+#photo6 {width: 350px; 
+        height: auto; 
+        padding: 15px; }
+
+footer {clear: both; }
+
 @media only screen and (min-width: 801px) {
                 .mobilesize {display: none; }
             }
 @media only screen and (max-width: 800px) {
                 .desktopsize {display: none; }
                 .mobilesize {display: block; 
-                                font-size: 1em; 
-                                justify-content: left;}
-            }
+                            font-size: 1em; 
+                            justify-content: left;
+                            font-size: 2em; }
+                .headshot {width: 100%;
+                          height: auto; 
+                          margin: 0px; 
+                          padding: auto;
+                          justify-content: center; }
+                }
+            
 
 .playwrite-au-sa {
   font-family: "Playwrite AU SA", cursive;
@@ -228,26 +280,3 @@
   font-weight: 900;
   font-style: italic;
 }
-
-header {display: flex; 
-        justify-content: space-between;
-        margin: 0 100px; }
-
-nav {text-align: center;
-        font-size: 2em ; }
-
-#photos {display: flex; 
-        flex-wrap: wrap; }
-
-#photosrow1, 
-#photosrow2, 
-#photosrow3 {padding: 15px; }
-
-#photo1, 
-#photo2, 
-#photo3, 
-#photo4, 
-#photo5,
-#photo6 {width: 350px; 
-        height: auto; 
-        padding: 15px; }
