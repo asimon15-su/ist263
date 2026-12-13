@@ -1,45 +1,69 @@
-body {background-color: #f1f1f1;
-      color: #26292e; }
+body {background-color: #f2f2f2;
+      color: #25282c; 
+      border: solid 7px #25282c; }
 
-#photobody {background-color: #26292e; 
-            color: #f1f1f1; }
-
-header {background-color: #4897e0; }
+header {background-color: #f2f2f2; 
+        border-bottom: solid #25282c 7px; 
+        color: #5096d8; }
 
 .headercontainer {margin: 0px 100px; 
                   justify-content: space-between; 
                   display: flex; }
 
 nav {text-align: center;
-      font-size: 2em ; 
-      background-color: #79b0e4; 
-      border: 5px #79b0e4 solid; 
-      margin: 0px 350px; }
+      font-size: 1.25em; 
+      color:#25282c;
+      margin: 0px 400px; 
+      padding: 0px 0px 10px 0px; }
 
 .headshot {float: left; 
           margin: 50px 10px;
-          border: solid 10px #ed4021; 
+          border: solid 5px #e2482c; 
           }
 
-#bio {padding: 50px 25px 50px 0px; }
+#bio {padding: 50px 0px 50px 0px; }
 
-p {border: solid 10px #f5ce40; }
+p {border: solid 10px #f7d043; 
+  border-radius: 8px; 
+  padding: 10px ;
+  border-left: none; 
+  border-top-left-radius: 0px ; 
+  border-bottom-left-radius: 0px; 
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
+  border-right: none; }
 
 #photos {display: flex; 
-        flex-wrap: wrap; }
+        flex-wrap: wrap; 
+        background-color: #25282c; 
+        padding: 15px; 
+        margin: none; }
 
-#photosrow1, 
-#photosrow2, 
-#photosrow3 {padding: 15px; }
+#photos article {position: relative; 
+                    display: flex; 
+                    padding: 15px; }
 
-#photo1, 
-#photo2, 
-#photo3, 
-#photo4, 
-#photo5,
-#photo6 {width: 350px; 
-        height: auto; 
-        padding: 15px; }
+#photos article img {display: block; }
+
+.photo-overlay {
+    position: absolute;
+    top: 15px; right: 15px; bottom: 15px; left: 15px;  /* matches the padding, so it covers only the image */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    box-sizing: border-box;
+    background: rgba(37, 40, 44, 0.8);
+    color: #f2f2f2;
+    text-align: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+}
+
+.photo-overlay.visible {
+    opacity: 1;
+}
 
 footer {clear: both; }
 
@@ -49,9 +73,11 @@ footer {clear: both; }
 @media only screen and (max-width: 800px) {
                 .desktopsize {display: none; }
                 .mobilesize {display: block; 
-                            font-size: 1em; 
-                            justify-content: left;
-                            font-size: 2em; }
+                            font-size: 1.5em; 
+                            border: 5px #5096d8 solid;
+                            border-radius: 8px ; 
+                            margin: auto; 
+                             }
                 .headshot {width: 100%;
                           height: auto; 
                           margin: 0px; 
