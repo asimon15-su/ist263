@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width" initial-scale="1.0">
+        <title>Amanda Simone Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+        <link rel="shortcut icon" type="image/x-icon" href="../favicon.ico">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playwrite+AU+SA:wght@100..400&display=swap" rel="stylesheet">
+    </head>
+   
+    <body class="barlow-semi-condensed-regular">
+        <header>
+            <div class="headercontainer">
+                <h2 class="header" id="headername">AMANDA SIMONE</h2>
+                <h2 class="header" id="headerportfolio">PORTFOLIO</h2>
+            </div>
+            <hr>
+            <div class="nav">
+                <nav class="desktopsize">
+                    <a href="index.html">Home</a>
+                    <span>&#124;</span> <!-- spans are for when media resizing in CSS -->
+                    <a href="photography.html">Photography</a>
+                    <span>&#124;</span>
+                    <a href="graphics.html">Graphics</a>
+                </nav> <!-- this will be centered on the page -->
+        
+                <nav class="mobilesize">
+                    <a href="index.html">Home</a>
+                    <a href="photography.html">Photography</a>
+                    <a href="graphics.html">Graphics</a>
+                </nav>
+            </div>
+        </header>
+    
+        <main>  
+            <div class="container" id="photos"> <!-- going to use CSS to flexbox these things -->
+                <div class="container" id="photosrow1">
+                    <article data-description="ACE Summer Day Camp, Restore Ministries Inc. Liberty Science Center, July 2025" onmouseover="showDescription()">
+                        <img src="media/resized_page2_pic1.jpg" alt="photo 1" id="photo1" > <!--will resize later in css-->
+                    </article>
+                    <article data-description="ACE Summer Day Camp, Restore Minsitries Inc. Art lessons, July 2025" onmouseover="showDescription ()">
+                        <img src="media/resized_page2_pic2.jpg" alt="photo 2" id="photo2">
+                    </article>
+                </div>
+                <div class="container" id="photosrow2">    
+                    <article data-description="ACE Summer Day Camp, Restore Minsitries Inc. Jenkinson's Boardwalk, July 2025" onmouseover="showDescription ()">
+                        <img src="media/resized_page2_pic3.jpg" alt="photo 3" id="photo3">
+                    </article>
+                    <article data-description="ACE Summer Day Camp, Restore Minsitries Inc. The Bronx Zoo, July 2025" onmouseover="showDescription ()">
+                        <img src="media/resized_page2_pic4.jpg" alt="photo 4" id="photo4">
+                    </article>
+                </div>
+                <div class="container" id="photosrow3">
+                    <article data-description="VBS, First Presbyterian Church of Cranford. Music time! July 2026." onmouseover="showDescription ()">
+                        <img src="media/resized_page2_pic5.jpg" alt="photo 5" id="photo5">
+                    </article>
+                    <article data-description="VBS, First Presbyterian Church of Cranford. Imagination Station, July 2026." onmouseover="showDescription ()">
+                        <img src="media/resized_page2_pic6.jpg" alt="photo 6" id="photo6">
+                    </article>
+                </div>
+                
+            </div>
+        </main>
+        <footer>
+            <hr>
+            &#169; 2026
+        </footer>
+    </body>
+</html>

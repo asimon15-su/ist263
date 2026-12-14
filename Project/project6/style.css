@@ -3,12 +3,14 @@ body {background-color: #f2f2f2;
       border: solid 7px #25282c; }
 
 header {background-color: #f2f2f2; 
-        border-bottom: solid #25282c 7px; 
+        border-bottom: solid #5096d8 7px; 
         color: #5096d8; }
 
 .headercontainer {margin: 0px 100px; 
                   justify-content: space-between; 
                   display: flex; }
+
+main {background-color: #25282c; }
 
 nav {text-align: center;
       font-size: 1.25em; 
@@ -21,7 +23,7 @@ nav {text-align: center;
           border: solid 5px #e2482c; 
           }
 
-#bio {padding: 50px 0px 50px 0px; }
+#bio {padding: 50px 0px 50px 0px;  }
 
 p {border: solid 10px #f7d043; 
   border-radius: 8px; 
@@ -31,7 +33,8 @@ p {border: solid 10px #f7d043;
   border-bottom-left-radius: 0px; 
   border-top-right-radius: 0px;
   border-bottom-right-radius: 0px;
-  border-right: none; }
+  border-right: none; 
+  background-color: #f2f2f2; }
 
 #photos {display: flex; 
         flex-wrap: wrap; 
@@ -47,13 +50,13 @@ p {border: solid 10px #f7d043;
 
 .photo-overlay {
     position: absolute;
-    top: 15px; right: 15px; bottom: 15px; left: 15px;  /* matches the padding, so it covers only the image */
+    top: 15px; right: 15px; bottom: 15px; left: 15px;
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 1rem;
     box-sizing: border-box;
-    background: rgba(37, 40, 44, 0.8);
+    background: #5096d8db;
     color: #f2f2f2;
     text-align: center;
     opacity: 0;
@@ -64,6 +67,15 @@ p {border: solid 10px #f7d043;
 .photo-overlay.visible {
     opacity: 1;
 }
+
+.graphicsrow1, .graphicsrow2 {text-align: center; }
+
+#graphics {margin: 0px; }
+
+h1, h2 {color: #5096d8; }
+
+.graphicsrow1 h1 {margin: 0px; 
+                  padding: 10px 10px 0px 10px; }
 
 footer {clear: both; }
 

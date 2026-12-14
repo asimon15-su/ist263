@@ -1,0 +1,81 @@
+<style>
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.photo {
+  position: relative;   /* lets the overlay sit on top of the photo */
+  flex: 1 1 300px;
+  overflow: hidden;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-overlay {
+  position: absolute;
+  inset: 0;             /* covers the whole photo; use bottom:0 + left/right:0 for a caption bar */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none; /* so the overlay doesn't steal the mouse and cause flicker */
+  transition: opacity 0.25s ease;
+}
+
+.photo-overlay.visible {
+  opacity: 1;
+}
+
+
+#venus,
+        #earth,
+        #mars,
+        #jupiter,
+        #saturn,
+        #uranus,
+        #neptune {display: none; }
+  #venusinfo,
+        #earthinfo,
+        #marsinfo,
+        #jupiterinfo,
+        #saturninfo,
+        #uranusinfo,
+        #neptuneinfo {display: none; }
+
+        
+</style>
+<script>
+  function PlanetsOff () {document.getElementById('mercury').style.display = 'none'; }
+  function MercuryOn () {
+        document.getElementById('mercury').style.display = 'block';
+        document.getElementById('mercuryinfo').style.display = 'block'; }
+</script>
+
+<div class="gallery">
+  <div class="photo" data-description="Sunrise over Lake Placid, 2025. Shot at f/8, 1/250s.">
+    <img src="photo1.jpg" alt="Sunrise over Lake Placid">
+  </div>
+  <div class="photo" data-description="Street musician in Brooklyn. Shot on 35mm film.">
+    <img src="photo2.jpg" alt="Street musician">
+  </div>
+</div>
+
+<img onclick="PlanetsOff (); MercuryOn (); " src="https://peopel-su.github.io/ist263/images/mecury.jpg" alt="mercury" id="mercurythumb">
+<div id="mercuryinfo">
+                <h2>Mercury</h2>
+                <p>Mercury is the smallest and innermost planet in the Solar System. Its orbit around the Sun takes
+                    87.97 Earth days, the shortest of all the planets in the Solar System. It is named after the Greek
+                    god Hermes (Ερμής), translated into Latin Mercurius Mercury, god of commerce, messenger of the gods,
+                    mediator between gods and mortals.</p>
+            </div>
