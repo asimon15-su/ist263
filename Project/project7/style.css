@@ -4,7 +4,7 @@ body {background-color: #f2f2f2;
 
 header {background-color: #f2f2f2; 
         border-bottom: solid #5096d8 7px; 
-        color: #5096d8; }
+        color: #1d80dd; }
 
 .headercontainer {margin: 0px 100px; 
                   justify-content: space-between; 
@@ -17,6 +17,10 @@ nav {text-align: center;
       color:#25282c;
       margin: 0px 400px; 
       padding: 0px 0px 10px 0px; }
+
+.aboutheading {text-align: center;
+               margin: 0px;
+              padding: 10px 0px;  }
 
 .headshot {float: left; 
           margin: 50px 10px;
