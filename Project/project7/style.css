@@ -2,7 +2,7 @@ body {background-color: #f2f2f2;
       color: #25282c; 
       border: solid 7px #25282c; }
 
-header {background-color: #f2f2f2; 
+header {background-color: #25282c; 
         border-bottom: solid #5096d8 7px; 
         color: #1d80dd; }
 
@@ -12,11 +12,14 @@ header {background-color: #f2f2f2;
 
 main {background-color: #25282c; }
 
+.aboutpagemain {background-color: #f2f2f2; }
+
 nav {text-align: center;
       font-size: 1.25em; 
       color:#25282c;
-      margin: 0px 400px; 
-      padding: 0px 0px 10px 0px; }
+      background-color: #f2f2f2;
+      margin: 10px 470px; 
+      padding: 5px 5px; }
 
 .aboutheading {text-align: center;
                margin: 0px;
@@ -80,6 +83,10 @@ h1, h2 {color: #5096d8; }
 
 .graphicsrow1 h1 {margin: 0px; 
                   padding: 10px 10px 0px 10px; }
+
+.graphicdesc {margin: 0px 100px; 
+              border: solid 10px #f7d043; 
+              border-radius: 8px;}
 
 footer {clear: both; }
 
