@@ -95,6 +95,10 @@ footer {clear: both; }
                           margin: 0px; 
                           padding: auto;
                           justify-content: center; }
+                .graphic1, .graphic2 {width: 100%; 
+                                      height: auto; 
+                                      padding: auto; 
+                                      justify-content: center; }
                 }
             
 
